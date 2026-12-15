@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SARV X</string>
+    <string name="company_name">Sarv Suvidha Training and Consultancy Services LLP</string>
+    <string name="app_tagline">Work • Track • Grow</string>
+    <string name="channel_tracking_name">Live Field Tracking</string>
+    <string name="channel_tracking_desc">Active GPS location sharing for field staff</string>
+    <string name="channel_alerts_name">SARV X Alerts</string>
+    <string name="channel_alerts_desc">Tasks, targets, offers, and attendance notifications</string>
+</resources>

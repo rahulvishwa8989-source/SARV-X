@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sarv_navy">#FF0A2463</color>
+    <color name="sarv_royal_blue">#FF0D47A1</color>
+    <color name="sarv_azure">#FF1976D2</color>
+    <color name="sarv_sky">#FF00B4D8</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

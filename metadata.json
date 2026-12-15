@@ -1,0 +1,8 @@
+{
+  "name": "Remix SARV X",
+  "description": "Enterprise field workforce management, attendance, visits, orders, tasks, performance, and admin panel for Sarv Suvidha Training and Consultancy Services LLP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
